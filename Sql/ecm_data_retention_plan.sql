@@ -1,0 +1,16 @@
+create table if not exists ecm_data_retention_plan(
+retention_plan_id bigint not null,
+plan_name varchar(255) null,
+business_unit varchar(255) null,
+record_category varchar(255) null,
+regulatory_authority varchar(255) null,
+regulation_reference varchar(255) null,
+retention_period_years bigint null,
+archive_after_years bigint null,
+purge_after_years bigint null,
+legal_hold_applicable varchar(255) null,
+review_cycle_months bigint null,
+plan_owner varchar(255) null,
+effective_from_date varchar(255) null,
+effective_to_date varchar(255) null,
+constraint ecm_data_retention_plan_pk primary key(retention_plan_id));

@@ -1,0 +1,15 @@
+create table if not exists ecm_disposition_certificate(
+disposition_certificate_id bigint not null,
+record_batch_id bigint null,
+retention_policy_id bigint null,
+disposition_workflow_id bigint null,
+certificate_number varchar(255) null,
+certificate_issued_by varchar(255) null,
+certificate_issued_date varchar(255) null,
+destruction_method varchar(255) null,
+destruction_vendor varchar(255) null,
+destruction_location varchar(255) null,
+total_records_disposed bigint null,
+total_storage_freed_mb bigint null,
+legal_hold_verified varchar(255) null,
+constraint ecm_disposition_certificate_pk primary key(disposition_certificate_id));
